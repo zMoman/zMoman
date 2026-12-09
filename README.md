@@ -1,8 +1,8 @@
-![Mohammed Al Amri. Software development, AI and data.](assets/profile-banner.webp)
+![zMoman | Software development, AI and data](assets/profile-banner.webp)
 
-I study computer science at **Carleton University**, specializing in AI and machine learning with a minor in statistics. I build web applications for searching and comparing data, and tools that automate repetitive work.
+Web applications and prototypes for search, recommendations, and automation.
 
-**[Portfolio](https://zmoman.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/mohammed-a-8b408b2b0/)**
+**[Portfolio](https://zmoman.github.io/Portfolio/)**
 
 ## Selected projects
 
