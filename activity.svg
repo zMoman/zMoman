@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
+<title id="title">zMoman · GitHub activity</title>
+<desc id="description">794 contributions, 179 active days, and a longest streak of 44 days over the past year. Each bar represents a week.</desc>
+<defs>
+          <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+            <stop stop-color="#101b2c"/>
+            <stop offset="1" stop-color="#111f31"/>
+          </linearGradient>
+          <linearGradient id="bar" x1="0" x2="0" y1="1" y2="0">
+            <stop stop-color="#216b84"/>
+            <stop offset="1" stop-color="#76e6e8"/>
+          </linearGradient>
+        </defs>
+        <rect x=".5" y=".5" width="959" height="359" rx="24" fill="url(#panel)" stroke="#34475c"/>
+        <path d="M44 81H916M44 196H916M44 272H916M44 314H916" stroke="#2d4257"/>
+        <g fill="#a9bdcf" font-family="system-ui, -apple-system, sans-serif" font-size="17">
+          <text x="44" y="223" font-size="15" letter-spacing="1.5">WEEKLY CONTRIBUTIONS</text>
+          <path d="M44 51H62" stroke="#76e6e8" stroke-width="4" stroke-linecap="round"/>
+        
+<text x="916" y="57" text-anchor="end">Dec 2025 – Dec 2026</text>
+<text x="78" y="61" fill="#f0f6ff" font-size="35" font-weight="700">zMoman</text>
+<text x="44" y="143" fill="#f0f6ff" font-size="48" font-weight="700">794</text>
+<text x="44" y="171" font-size="18">Contributions</text>
+<text x="350" y="143" fill="#f0f6ff" font-size="48" font-weight="700">179</text>
+<text x="350" y="171" font-size="18">Active days</text>
+<text x="654" y="143" fill="#f0f6ff" font-size="48" font-weight="700">44 days</text>
+<text x="654" y="171" font-size="18">Longest streak</text>
+<rect x="44.00" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<text x="44.00" y="337" font-size="14">Dec</text>
+<rect x="60.45" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<rect x="76.91" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="93.36" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="109.81" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<text x="109.81" y="337" font-size="14">Jan</text>
+<rect x="126.26" y="310.48" width="12.45" height="3.52" rx="2" fill="url(#bar)"/>
+<rect x="142.72" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="159.17" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="175.62" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<text x="175.62" y="337" font-size="14">Feb</text>
+<rect x="192.08" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="208.53" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<rect x="224.98" y="310.48" width="12.45" height="3.52" rx="2" fill="url(#bar)"/>
+<rect x="241.43" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<text x="241.43" y="337" font-size="14">Mar</text>
+<rect x="257.89" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<rect x="274.34" y="295.70" width="12.45" height="18.30" rx="2" fill="url(#bar)"/>
+<rect x="290.79" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="307.25" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<rect x="323.70" y="306.26" width="12.45" height="7.74" rx="2" fill="url(#bar)"/>
+<text x="323.70" y="337" font-size="14">Apr</text>
+<rect x="340.15" y="304.15" width="12.45" height="9.85" rx="2" fill="url(#bar)"/>
+<rect x="356.60" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="373.06" y="306.96" width="12.45" height="7.04" rx="2" fill="url(#bar)"/>
+<rect x="389.51" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<text x="389.51" y="337" font-size="14">May</text>
+<rect x="405.96" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="422.42" y="304.85" width="12.45" height="9.15" rx="2" fill="url(#bar)"/>
+<rect x="438.87" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<rect x="455.32" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="471.77" y="311.00" width="12.45" height="3.00" rx="2" fill="url(#bar)"/>
+<text x="471.77" y="337" font-size="14">Jun</text>
+<rect x="488.23" y="279.52" width="12.45" height="34.48" rx="2" fill="url(#bar)"/>
+<rect x="504.68" y="295.70" width="12.45" height="18.30" rx="2" fill="url(#bar)"/>
+<rect x="521.13" y="299.93" width="12.45" height="14.07" rx="2" fill="url(#bar)"/>
+<rect x="537.58" y="283.74" width="12.45" height="30.26" rx="2" fill="url(#bar)"/>
+<text x="537.58" y="337" font-size="14">Jul</text>
+<rect x="554.04" y="238.00" width="12.45" height="76.00" rx="2" fill="url(#bar)"/>
+<rect x="570.49" y="278.11" width="12.45" height="35.89" rx="2" fill="url(#bar)"/>
+<rect x="586.94" y="299.93" width="12.45" height="14.07" rx="2" fill="url(#bar)"/>
+<rect x="603.40" y="299.93" width="12.45" height="14.07" rx="2" fill="url(#bar)"/>
+<text x="603.40" y="337" font-size="14">Aug</text>
+<rect x="619.85" y="305.56" width="12.45" height="8.44" rx="2" fill="url(#bar)"/>
+<rect x="636.30" y="307.67" width="12.45" height="6.33" rx="2" fill="url(#bar)"/>
+<rect x="652.75" y="308.37" width="12.45" height="5.63" rx="2" fill="url(#bar)"/>
+<rect x="669.21" y="302.74" width="12.45" height="11.26" rx="2" fill="url(#bar)"/>
+<rect x="685.66" y="297.81" width="12.45" height="16.19" rx="2" fill="url(#bar)"/>
+<text x="685.66" y="337" font-size="14">Sep</text>
+<rect x="702.11" y="293.59" width="12.45" height="20.41" rx="2" fill="url(#bar)"/>
+<rect x="718.57" y="297.11" width="12.45" height="16.89" rx="2" fill="url(#bar)"/>
+<rect x="735.02" y="300.63" width="12.45" height="13.37" rx="2" fill="url(#bar)"/>
+<rect x="751.47" y="299.22" width="12.45" height="14.78" rx="2" fill="url(#bar)"/>
+<text x="751.47" y="337" font-size="14">Oct</text>
+<rect x="767.92" y="296.41" width="12.45" height="17.59" rx="2" fill="url(#bar)"/>
+<rect x="784.38" y="297.81" width="12.45" height="16.19" rx="2" fill="url(#bar)"/>
+<rect x="800.83" y="292.89" width="12.45" height="21.11" rx="2" fill="url(#bar)"/>
+<rect x="817.28" y="307.67" width="12.45" height="6.33" rx="2" fill="url(#bar)"/>
+<text x="817.28" y="337" font-size="14">Nov</text>
+<rect x="833.74" y="312.00" width="12.45" height="2.00" rx="2" fill="#2d4257"/>
+<rect x="850.19" y="306.26" width="12.45" height="7.74" rx="2" fill="url(#bar)"/>
+<rect x="866.64" y="283.04" width="12.45" height="30.96" rx="2" fill="url(#bar)"/>
+<rect x="883.09" y="296.41" width="12.45" height="17.59" rx="2" fill="url(#bar)"/>
+<rect x="899.55" y="299.22" width="12.45" height="14.78" rx="2" fill="url(#bar)"/>
+</g></svg>
