@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
 <title id="title">zMoman · GitHub activity</title>
-<desc id="description">795 contributions, 179 active days, and a longest streak of 44 days over the past year. Each bar represents a week.</desc>
+<desc id="description">801 contributions, 180 active days, and a longest streak of 44 days over the past year. Each bar represents a week.</desc>
 <defs>
           <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
             <stop stop-color="#101b2c"/>
@@ -19,9 +19,9 @@
         
 <text x="916" y="57" text-anchor="end">Dec 2025 – Dec 2026</text>
 <text x="78" y="61" fill="#f0f6ff" font-size="35" font-weight="700">zMoman</text>
-<text x="44" y="143" fill="#f0f6ff" font-size="48" font-weight="700">795</text>
+<text x="44" y="143" fill="#f0f6ff" font-size="48" font-weight="700">801</text>
 <text x="44" y="171" font-size="18">Contributions</text>
-<text x="350" y="143" fill="#f0f6ff" font-size="48" font-weight="700">179</text>
+<text x="350" y="143" fill="#f0f6ff" font-size="48" font-weight="700">180</text>
 <text x="350" y="171" font-size="18">Active days</text>
 <text x="654" y="143" fill="#f0f6ff" font-size="48" font-weight="700">44 days</text>
 <text x="654" y="171" font-size="18">Longest streak</text>
@@ -89,5 +89,5 @@
 <rect x="850.19" y="306.26" width="12.45" height="7.74" rx="2" fill="url(#bar)"/>
 <rect x="866.64" y="283.04" width="12.45" height="30.96" rx="2" fill="url(#bar)"/>
 <rect x="883.09" y="296.41" width="12.45" height="17.59" rx="2" fill="url(#bar)"/>
-<rect x="899.55" y="298.52" width="12.45" height="15.48" rx="2" fill="url(#bar)"/>
+<rect x="899.55" y="294.30" width="12.45" height="19.70" rx="2" fill="url(#bar)"/>
 </g></svg>
